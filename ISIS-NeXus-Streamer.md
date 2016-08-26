@@ -17,9 +17,11 @@ If using a virtual cluster then the following are also needed:
 ## Running the system tests
 
 With a virtual cluster:
+
 `test.py /path/to/data/dir/`
 
 With a real cluster:
+
 `test.py /path/to/data/dir/ -p -b my_broker:9092`
 
 
